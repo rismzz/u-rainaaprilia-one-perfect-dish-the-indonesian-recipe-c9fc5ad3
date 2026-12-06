@@ -37,4 +37,4 @@ SIAP SUBMIT — menunggu agen utama.
 ## SUBMITTED 2026-12-07 ~01:4x WIB (main agent)
 - Submission 01a24ca3-dcb6-757f-9388-ade0f7a57f49, claim AF-S4RXY-VRRGM-43KP5-G8K35, stage submitted.
 - Bundle v1 sha256 3980d6e30ed5f0c0b71dc0a1b578eeb54f462e44dcda63246a50d8ca704bab49, kit check 14/14, reproduces 75.4%, priced 1 row. Session: builder 95b303be only. Usage file ~/workspace/makefun/muse-usage-watch-20261207-0122.jsonl (2 rows).
-- Blind r1 cutoff 2026-12-07T02:00Z (9 Des 09:00 WIB — 7 Des 09:00 WIB). Tutup 7 Des 18:00 UTC (8 Des 01:00 WIB).
+- Blind r1 cutoff 2026-12-07T02:00Z (7 Des 09:00 WIB). Tutup 7 Des 18:00 UTC (8 Des 01:00 WIB).
